@@ -43,7 +43,7 @@
             ]
         }
     ],
-    "latex-workshop.latex.texDirs": [".", "./ieee", "./source"],
+    "latex-workshop.latex.texDirs": [".", "./source"],
     "latex-workshop.latex.env": {
         "TEXINPUTS": ".:./ieee:./source:"
     }

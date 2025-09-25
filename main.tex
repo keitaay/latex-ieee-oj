@@ -1,26 +1,30 @@
 % !TeX root = main.tex
 \input{source/_frontmatter.tex}
 \begin{document}
+\receiveddate{XX Month, XXXX}
+\reviseddate{XX Month, XXXX}
+\accepteddate{XX Month, XXXX}
+\publisheddate{XX Month, XXXX}
+\currentdate{XX Month, XXXX}
+\doiinfo{XXXX.2022.1234567}
+
+\markboth{}{Author {et al.}}
 
 % Document title format depends on publication type.
-% If this is a journal article:
 \title{Title}
-
-% If this is a conference paper:
-%\title{
-%Title*\\
-%\thanks{Identify applicable funding agency here. If none, delete this.}
-%}
 
 % Document heading
 \input{source/_authors.tex}
-\maketitle
+
 \begin{abstract}
 \input{source/_abstract.tex}
 \end{abstract}
 \begin{IEEEkeywords}
 Some, Keywords, Here.
 \end{IEEEkeywords}
+
+% Title is now created after abstract and keywords
+\maketitle
 
 % The main text of this document is also defined elsewhere
 \section{Introduction}

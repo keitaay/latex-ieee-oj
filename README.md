@@ -1,6 +1,6 @@
-# LaTeX Template for IEEE Publications
+# LaTeX Template for IEEE Open Journal Publications
 
-This is a LaTeX template for writing papers for the IEEE. It is based off of the IEEE's official templates, with some folder reorganizations and quality-of-life improvements to make the document's structure more modular.
+This is a LaTeX template for writing papers for *Open Journal* outlets from the IEEE. It is based off of the IEEE's official templates, with some folder reorganizations and quality-of-life improvements to make the document's structure more modular.
 
 The main text of the document is defined in `main.tex`. The document's dependencies are spread out between a `source` folder for text and figures, `ieee` for template-related materials provided by the IEEE, `references.bib` for the bibliography, and `.vscode` for settings to edit this in Microsoft Visual Studio Code.
 
@@ -22,8 +22,6 @@ Note that this template is designed to be a simple, bare-bones way to get starte
 
 - `.vscode/` - Recommended settings for Visual Studio Code, including the LaTeX Workshop extension.
 
-- `ieee/` - Folder containing the IEEE class files and templates for various IEEE outlets.
-
 - `source/` - Folder containing the main text of the document, figures, and other resources.
 
 - `results/` - Folder for storing generated results, such as PDFs, figures and tables.
@@ -31,6 +29,8 @@ Note that this template is designed to be a simple, bare-bones way to get starte
 - `references.bib` - Bibliography file for managing references.
 
 - `main.tex` - Main LaTeX document file that defines the structure of your document.
+
+- `ieeetj.cls` - Class file from the IEEE for Open Journal publications.
 
 - `build.bash` - Bash script for quickly building the LaTeX document and generating a PDF.
 
@@ -92,33 +92,11 @@ To keep your IEEE templates up to date:
 
 - Periodically check the [IEEE's LaTeX Template Selector](https://template-selector.ieee.org/) for updates to class files or template materials.
 
-- If updates are available, download the new files and replace the corresponding files in your `ieee` folder or outlet-specific subfolders.
+- If updates are available, download the new files and replace `ieeetj.cls` and any other relevant files.
 
 - Review the release notes or documentation for any changes in usage or required packages.
 
 - Test your document after updating to ensure compatibility and correct formatting.
-
-### Configure the Template for a Specific Outlet
-
-This template is designed to be flexible for various IEEE outlets. You can choose the appropriate class file and rendering mode based on your intended publication. The class files are located in the `ieee` folder, and you can select the one that matches your needs. Alternatively, you can use [`ieee/IEEEtran.cls`](./ieee/IEEEtran.cls) for a generic IEEE publication.
-
-To find the right class file, you can use the [IEEE's LaTeX Template Selector](https://template-selector.ieee.org/) to download dependencies for your specific outlet. To do this, you should follow these steps:
-
-1. Download the LaTeX template for your intended publication from the IEEE's template selector.
-
-2. Create a subfolder within the `ieee` folder for your specific outlet (e.g. `tmi`).
-
-3. Extract the downloaded template files into this subfolder.
-
-4. Update the `\documentclass` command in [the document's frontmatter declaration](./source/_frontmatter.tex) to point to your specific class file.
-
-   **Example:** If your class file is in `ieee/tmi/IEEEtran.cls`, update your frontmatter to:
-   
-   ```{latex}
-   \documentclass[conference]{ieee/tmi/IEEEtran}
-   ```
-
-5. Update any paths in your outlet-specific LaTeX template to point to the correct parent folder.
 
 ### Generate a PDF of a Document
 
@@ -133,14 +111,6 @@ To convert the LaTeX document to other formats like HTML or Markdown, you can us
 ## 🚨 Common Mistakes
 
 Here are some common mistakes that can occur when using this template, along with their solutions:
-
-### Incorrect Class File Path
-
-Remember that you will need to adjust the path to the class file based on where you placed it in the `ieee` folder!
-
-For example, `\documentclass[...]{IEEEtran}` presumes that the class file `IEEEtran.cls` is located in the same folder as the main document `main.tex`.
-
-If you placed it in a subfolder like `ieee/tmi`, you would use `\documentclass[...]{ieee/tmi/IEEEtran}`. ***Note that the file extension `.cls` is not included in the command!***
 
 ### Missing Bibliography File
 

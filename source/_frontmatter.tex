@@ -1,17 +1,5 @@
-% Supersede the IEEE's preference for "color" package with the
-% more modern "xcolor". See https://tex.stackexchange.com/questions/570510
-\RequirePackage{xcolor}
-
-% Call the appropriate class file and rendering mode for "IEEEtran"
-% depending on your intended format and publication outlet. Note that
-% it may be helpful to move class files into the "ieee" folder. If you
-% need to use a publication-specific class file (which may or may not
-% contain additional dependencies), you could choose to create a
-% subfolder within "ieee" for your particular needs.
-%\documentclass[journal,twoside,web]{ieee/IEEEtran}
-%\documentclass[conference]{ieee/IEEEtran}
-\documentclass[journal,twoside,web]{ieee/tmi/ieeecolor-2025}
-\usepackage{ieee/tmi/tmi}
+% !TeX root = ../main.tex
+\documentclass{ieeetj}
 
 % If your intended publication requires funding acknowledgments
 % in the first footnote on the front page, enable this line:
@@ -21,14 +9,19 @@
 \usepackage{cite}
 \usepackage{amsmath,amssymb,amsfonts}
 \usepackage{algorithmic}
-\usepackage[pdftex]{graphicx}
+\usepackage{graphicx,color}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{hyperref}
 \graphicspath{{fig/}}
 \DeclareGraphicsExtensions{.pdf,.png,.eps}
 \usepackage{textcomp}
 \usepackage{array,multirow,siunitx,stfloats,svg,wrapfig,colortbl}
-\usepackage[table,xcdraw]{xcolor}
 \usepackage[caption=false,font=footnotesize]{subfig}
+\AtBeginDocument{\definecolor{tmlcncolor}{cmyk}{0.93,0.59,0.15,0.02}\definecolor{NavyBlue}{RGB}{0,86,125}}
 
 % Define text for headers in the document
-\markboth{\journalname, VOL. XX, NO. XX, XXXX 2025}
-{Author \MakeLowercase{\textit{et al.}}: Title}
+\def\OJlogo{\vspace{-4pt}$<$Society logo(s) and publication title will appear here.$>$}
+\def\seclogo{\vspace{10pt}$<$Society logo(s) and publication title will appear here.$>$}
+
+\def\authorrefmark#1{\ensuremath{^{\textbf{#1}}}}
