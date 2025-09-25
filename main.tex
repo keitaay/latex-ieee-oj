@@ -1,0 +1,41 @@
+% !TeX root = main.tex
+\input{source/_frontmatter.tex}
+\begin{document}
+
+% Document title format depends on publication type.
+% If this is a journal article:
+\title{Title}
+
+% If this is a conference paper:
+%\title{
+%Title*\\
+%\thanks{Identify applicable funding agency here. If none, delete this.}
+%}
+
+% Document heading
+\input{source/_authors.tex}
+\maketitle
+\begin{abstract}
+\input{source/_abstract.tex}
+\end{abstract}
+\begin{IEEEkeywords}
+Some, Keywords, Here.
+\end{IEEEkeywords}
+
+% The main text of this document is also defined elsewhere
+\section{Introduction}
+\input{source/text.tex}
+
+% Appendices, if any, are also defined in a separate file
+%\input{source/appendix.tex}
+
+% Acknowledgments; note the star in the section command,
+% which prevents the section header from being numbered
+\section*{Acknowledgment}
+\input{source/_acknowledgment.tex}
+
+% References
+\bibliographystyle{IEEEtran}
+\bibliography{references.bib}
+
+\end{document}

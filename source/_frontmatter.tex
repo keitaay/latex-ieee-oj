@@ -1,0 +1,34 @@
+% Supersede the IEEE's preference for "color" package with the
+% more modern "xcolor". See https://tex.stackexchange.com/questions/570510
+\RequirePackage{xcolor}
+
+% Call the appropriate class file and rendering mode for "IEEEtran"
+% depending on your intended format and publication outlet. Note that
+% it may be helpful to move class files into the "ieee" folder. If you
+% need to use a publication-specific class file (which may or may not
+% contain additional dependencies), you could choose to create a
+% subfolder within "ieee" for your particular needs.
+%\documentclass[journal,twoside,web]{ieee/IEEEtran}
+%\documentclass[conference]{ieee/IEEEtran}
+\documentclass[journal,twoside,web]{ieee/tmi/ieeecolor-2025}
+\usepackage{ieee/tmi/tmi}
+
+% If your intended publication requires funding acknowledgments
+% in the first footnote on the front page, enable this line:
+% \IEEEoverridecommandlockouts
+
+% Call other dependencies
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage[pdftex]{graphicx}
+\graphicspath{{fig/}}
+\DeclareGraphicsExtensions{.pdf,.png,.eps}
+\usepackage{textcomp}
+\usepackage{array,multirow,siunitx,stfloats,svg,wrapfig,colortbl}
+\usepackage[table,xcdraw]{xcolor}
+\usepackage[caption=false,font=footnotesize]{subfig}
+
+% Define text for headers in the document
+\markboth{\journalname, VOL. XX, NO. XX, XXXX 2025}
+{Author \MakeLowercase{\textit{et al.}}: Title}

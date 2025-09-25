@@ -1,0 +1,50 @@
+{
+    "terminal.integrated.cwd": "${workspaceFolder}",
+    "latex-workshop.formatting.latex": "none",
+    "latex-workshop.latex.recipe.default": "lastUsed",
+    "latex-workshop.latex.autoBuild.run": "never",
+    "latex-workshop.latex.recipes": [
+        {
+            "name": "Build with Bash Script",
+            "tools": [
+                "bashBuild"
+            ]
+        },
+        {
+            "name": "pdflatex -> bibtex -> pdflatex x 2",
+            "tools": [
+            "pdflatex",
+            "bibtex",
+            "pdflatex",
+            "pdflatex"
+            ]
+        }
+    ],
+    "latex-workshop.latex.tools": [
+        {
+            "name": "bashBuild",
+            "command": "./build.bash",
+            "args": [],
+        },
+        {
+            "name": "pdflatex",
+            "command": "pdflatex",
+            "args": [
+                "-interaction=nonstopmode",
+                "-file-line-error",
+                "%DOC%"
+            ]
+        },
+        {
+            "name": "bibtex",
+            "command": "bibtex",
+            "args": [
+                "%DOCFILE%"
+            ]
+        }
+    ],
+    "latex-workshop.latex.texDirs": [".", "./ieee", "./source"],
+    "latex-workshop.latex.env": {
+        "TEXINPUTS": ".:./ieee:./source:"
+    }
+}
